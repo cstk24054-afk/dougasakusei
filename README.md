@@ -1,5 +1,9 @@
 
 
+https://github.com/user-attachments/assets/ded21973-2994-4c1a-9077-c3fd8de81237
+
+
+
 Uploading hamster-preview.mp4…
 
 # 制作動画アーカイブ
