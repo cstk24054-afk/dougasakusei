@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/e3fadb1d-507d-436d-beb8-3299b88c26c1
+
 # 制作動画アーカイブ
 
 完成したMP4を作品の種類ごとに保管します。フォルダを開いて作品を選ぶと、ファイル画面の **Download raw file** から元の動画をダウンロードできます。
